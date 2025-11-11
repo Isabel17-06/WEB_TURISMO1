@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo en Ecuador</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <style>
+        body{
+            background-color:#fffdf7;
+        }
+        .navbar{
+            background-color:#ffd8b8;
+        }
+        .section-box{
+            background-color:#e4f7d2;
+            padding:20px;
+            border-radius:10px;
+            margin-bottom:20px;
+        }
+        .btn-custom{
+            background-color:#a9d8ff;
+            color:#000;
+        }
+        .btn-custom:hover{
+            background-color:#8bc9ff;
+        }
+        footer{
+            background-color:#ffeaa7;
+            padding:20px;
+        }
+    </style>
+<style>
+        body{font-family:'Poppins', sans-serif; font-size:18px;}
+        h1, h2, h3, nav a.nav-link, .navbar-brand{font-family:'Poppins', sans-serif; font-weight:600;}
+        .navbar-brand{font-size:32px;}
+        nav a.nav-link{font-size:20px;}
+    </style>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+        <a class="navbar-brand" href="#">Turismo en Ecuador</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="#destinos" class="nav-link">Destinos</a></li>
+                <li class="nav-item"><a href="#gastronomia" class="nav-link">Gastronomía</a></li>
+                <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- MODAL AUTOMÁTICO -->
+<div class="modal fade" id="bienvenida" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">¡Bienvenido!😄</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        Gracias por visitar nuestra página de turismo.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CAROUSEL -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/img1.jpg" class="d-block w-100" alt="Imagen 1">
+    </div>
+    <div class="carousel-item">
+      <img src="img/img2.jpg" class="d-block w-100" alt="Imagen 2">
+    </div>
+    <div class="carousel-item">
+      <img src="img/img3.jpg" class="d-block w-100" alt="Imagen 3">
+    </div>
+    <div class="carousel-item">
+      <img src="img/img33.jpg" class="d-block w-100" alt="Imagen 4">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- TEXTO -->
+<div class="container mt-4">
+    <div class="section-box">
+        <h2>Destinos</h2>
+        <p>Ecuador tiene playas, montañas, selva y islas únicas en el mundo.</p>
+    </div>
+</div>
+
+<!-- VIDEO -->
+<div class="container mt-4">
+    <h3>Video turístico</h3>
+    <div class="ratio ratio-16x9">
+<iframe src="https://www.youtube.com/embed/-ufdZz9Ehew" allowfullscreen class="w-100" height="400"></iframe>
+    </div>
+</div>
+
+<!-- GALERÍA -->
+<div class="container mt-4">
+<h3>Galería</h3>
+<div class="row g-3">
+<div class="col-md-4"><img class="gallery-img" src="img/img4.jpg" class="img-fluid rounded"></div>
+<div class="col-md-4"><img class="gallery-img" src="img/img5.jpg" class="img-fluid rounded"></div>
+<div class="col-md-4"><img class="gallery-img" src="img/img6.jpg" class="img-fluid rounded"></div>
+</div>
+</div>
+<!-- ACCORDION -->
+<div class="container mt-4">
+<h3>Regiones</h3>
+<div class="accordion" id="accordionBasic">
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#c1">Costa</button>
+    </h2>
+    <div id="c1" class="accordion-collapse collapse show" data-bs-parent="#accordionBasic">
+      <div class="accordion-body">Playas y clima cálido.</div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#c2">Sierra</button>
+    </h2>
+    <div id="c2" class="accordion-collapse collapse" data-bs-parent="#accordionBasic">
+      <div class="accordion-body">Montañas y volcanes.</div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#c3">Oriente</button>
+    </h2>
+    <div id="c3" class="accordion-collapse collapse" data-bs-parent="#accordionBasic">
+      <div class="accordion-body">Selva amazónica.</div>
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#c4">Galápagos</button>
+    </h2>
+    <div id="c4" class="accordion-collapse collapse" data-bs-parent="#accordionBasic">
+      <div class="accordion-body">Islas únicas en el mundo.</div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- TABS -->
+<div class="container mt-4">
+<h3>Información extra</h3>
+<ul class="nav nav-tabs">
+    <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#t1">Comida</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#t2">Clima</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#t3">Fauna</button></li>
+</ul>
+<div class="tab-content border p-3 border-top-0">
+    <div class="tab-pane fade show active" id="t1">Ecuador tiene una gastronomía variada y colorida.</div>
+    <div class="tab-pane fade" id="t2">El clima cambia según la región.</div>
+    <div class="tab-pane fade" id="t3">Hay animales únicos como las iguanas marinas.</div>
+</div>
+</div>
+
+<br>
+<!--MAPA-->
+<h3>Guíate con el mapa🗺️📍</h3>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31918.317879697854!2d-78.53973992089846!3d-0.2168869000000075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d59a26c7b4d69d%3A0xb9becfbfc3ff69d8!2sMinisterio%20de%20Turismo!5e0!3m2!1ses-419!2sec!4v1762826021441!5m2!1ses-419!2sec" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<br>
+
+<!-- FOOTER -->
+<footer class="text-center mt-4">
+    <p>Síguenos</p>
+    <a href="#" class="me-2"><i class="bi bi-facebook"></i></a>
+    <a href="#" class="me-2"><i class="bi bi-instagram"></i></a>
+    <a href="#"><i class="bi bi-twitter"></i></a>
+    <p>Contacto: info@turismoEnEcuador.com</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    const m = new bootstrap.Modal(document.getElementById('bienvenida'));
+    window.onload = () => m.show();
+</script>
+
+</body>
+</html>
+
